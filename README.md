@@ -41,3 +41,7 @@ python3 -m http.server 8000
 ## 배포
 
 GitHub 저장소의 Settings → Pages에서 Source를 `Deploy from a branch`, 브랜치를 `main`, 폴더를 `/ (root)`로 고릅니다. 그 뒤로는 `main`에 올릴 때마다 자동으로 반영됩니다.
+
+## 작업 원본
+
+카드와 요약집을 만드는 원본, 기출문제집 PDF, 검수 기록은 [`source` 브랜치](../../tree/source)에 있습니다. 용량이 커서 이 브랜치만 받을 때는 `git clone --single-branch`를 씁니다.
